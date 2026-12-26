@@ -1,0 +1,118 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: ChargeGuard 1.0.0\n"
+"Report-Msgid-Bugs-To: https://github.com/Ca11back/ChargeGuard/issues\n"
+"POT-Creation-Date: 2026-12-26 18:37+0800\n"
+"PO-Revision-Date: 2026-12-26 18:37+0800\n"
+"Last-Translator: ChargeGuard contributors\n"
+"Language-Team: Chinese (Simplified)\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Adaptive"
+msgstr "自适应"
+
+msgid "Battery"
+msgstr "电池"
+
+msgid "Battery details"
+msgstr "电池详情"
+
+msgid "Battery health"
+msgstr "电池健康"
+
+msgid "Battery power"
+msgstr "电池功率"
+
+msgid "Bypass"
+msgstr "旁路供电"
+
+msgid "Charge level"
+msgstr "当前电量"
+
+msgid "ChargeGuard"
+msgstr "充电守护"
+
+msgid "Charging"
+msgstr "充电中"
+
+msgid "Charging mode"
+msgstr "充电模式"
+
+msgid "Charging modes unavailable"
+msgstr "充电模式不可用"
+
+msgid "Could not confirm charging mode"
+msgstr "无法确认充电模式"
+
+msgid "Custom"
+msgstr "自定义"
+
+msgid "Cycle count"
+msgstr "循环次数"
+
+msgid "Design capacity"
+msgstr "设计容量"
+
+msgid "Discharging"
+msgstr "放电中"
+
+msgid "Empty"
+msgstr "电量耗尽"
+
+msgid "Fast"
+msgstr "快速充电"
+
+msgid "Full capacity"
+msgstr "满充容量"
+
+msgid "Fully charged"
+msgstr "已充满"
+
+msgid "Health"
+msgstr "健康度"
+
+msgid "Loading…"
+msgstr "正在加载…"
+
+msgid "Long Life"
+msgstr "电池养护"
+
+msgid "Multiple batteries support charging modes"
+msgstr "多块电池支持充电模式，无法自动选择"
+
+msgid "No battery detected"
+msgstr "未检测到电池"
+
+msgid "Permission denied"
+msgstr "权限不足"
+
+msgid "Requires UPower 1.91.6 or later"
+msgstr "需要 UPower 1.91.6 或更高版本"
+
+msgid "Standard"
+msgstr "标准充电"
+
+msgid "Status"
+msgstr "状态"
+
+msgid "Switching…"
+msgstr "正在切换…"
+
+msgid "Trickle"
+msgstr "涓流充电"
+
+msgid "UPower unavailable"
+msgstr "UPower 不可用"
+
+msgid "Unknown"
+msgstr "未知"
+
+msgid "Waiting to charge"
+msgstr "等待充电"
+
+msgid "Waiting to discharge"
+msgstr "等待放电"

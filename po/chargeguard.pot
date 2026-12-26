@@ -1,0 +1,119 @@
+# ChargeGuard translations.
+# Distributed under the same license as ChargeGuard.
+msgid ""
+msgstr ""
+"Project-Id-Version: ChargeGuard 1.0.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-26 18:37+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Adaptive"
+msgstr ""
+
+msgid "Battery"
+msgstr ""
+
+msgid "Battery details"
+msgstr ""
+
+msgid "Battery health"
+msgstr ""
+
+msgid "Battery power"
+msgstr ""
+
+msgid "Bypass"
+msgstr ""
+
+msgid "Charge level"
+msgstr ""
+
+msgid "ChargeGuard"
+msgstr ""
+
+msgid "Charging"
+msgstr ""
+
+msgid "Charging mode"
+msgstr ""
+
+msgid "Charging modes unavailable"
+msgstr ""
+
+msgid "Could not confirm charging mode"
+msgstr ""
+
+msgid "Custom"
+msgstr ""
+
+msgid "Cycle count"
+msgstr ""
+
+msgid "Design capacity"
+msgstr ""
+
+msgid "Discharging"
+msgstr ""
+
+msgid "Empty"
+msgstr ""
+
+msgid "Fast"
+msgstr ""
+
+msgid "Full capacity"
+msgstr ""
+
+msgid "Fully charged"
+msgstr ""
+
+msgid "Health"
+msgstr ""
+
+msgid "Loading…"
+msgstr ""
+
+msgid "Long Life"
+msgstr ""
+
+msgid "Multiple batteries support charging modes"
+msgstr ""
+
+msgid "No battery detected"
+msgstr ""
+
+msgid "Permission denied"
+msgstr ""
+
+msgid "Requires UPower 1.91.6 or later"
+msgstr ""
+
+msgid "Standard"
+msgstr ""
+
+msgid "Status"
+msgstr ""
+
+msgid "Switching…"
+msgstr ""
+
+msgid "Trickle"
+msgstr ""
+
+msgid "UPower unavailable"
+msgstr ""
+
+msgid "Unknown"
+msgstr ""
+
+msgid "Waiting to charge"
+msgstr ""
+
+msgid "Waiting to discharge"
+msgstr ""

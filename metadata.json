@@ -1,0 +1,10 @@
+{
+  "uuid": "chargeguard@github.com",
+  "name": "ChargeGuard",
+  "description": "Switch battery charging modes in Quick Settings and view battery health. Requires UPower 1.91.6 or later and compatible hardware.",
+  "gettext-domain": "chargeguard",
+  "shell-version": ["50", "51"],
+  "url": "https://github.com/Ca11back/ChargeGuard",
+  "version": 4,
+  "version-name": "1.0.0"
+}

@@ -1,47 +1,49 @@
-name: CI
-
+name: ChargeGuard
 on:
+  pull_request:
+  push:
+    branches: [main]
+    tags: ['v*.*.*']
   workflow_dispatch:
 
+permissions:
+  contents: read
+
 jobs:
-  rust:
-    name: Rust
+  extension:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout
-        uses: actions/checkout@v7
-
-      - name: Use stable Rust
+      - uses: actions/checkout@v7
+      - name: Test and package the extension
         run: |
-          rustup toolchain install stable --profile minimal
-          rustup default stable
-          rustup component add rustfmt clippy
+          docker run --rm -v "$PWD:/src" -w /src archlinux:base bash -ec '
+            pacman -Syu --noconfirm --needed dbus gettext gjs gnome-shell make nodejs unzip
+            make pack
+          '
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ChargeGuard
+          path: dist/*.zip
+          if-no-files-found: error
 
-      - name: Format
-        run: cargo fmt --all --check
-
-      - name: Test
-        run: cargo test --workspace --all-features
-
-      - name: Clippy
-        run: cargo clippy --workspace --all-targets --all-features -- -D warnings
-
-  gnome-extension:
-    name: GNOME extension
+  release:
+    if: startsWith(github.ref, 'refs/tags/v')
+    needs: extension
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
     steps:
-      - name: Checkout
-        uses: actions/checkout@v7
-
-      - name: Validate metadata
-        run: python3 -m json.tool gnome-extension/metadata.json
-
-      - name: Check JavaScript syntax
+      - uses: actions/checkout@v7
+      - uses: actions/download-artifact@v4
+        with:
+          name: ChargeGuard
+          path: dist
+      - name: Draft release
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
-          node --input-type=module --check < gnome-extension/extension.js
-          node --input-type=module --check < gnome-extension/prefs.js
-          node --input-type=module --check < gnome-extension/protocol.js
-          node --input-type=module --check < gnome-extension/error-contract.js
-
-      - name: Test GNOME error contract
-        run: node tests/gnome-error-contract.test.js
+          test "$GITHUB_REF_NAME" = "v$(jq -r '.["version-name"]' metadata.json)"
+          (cd dist && sha256sum *.zip > SHA256SUMS)
+          gh release create "$GITHUB_REF_NAME" dist/* --verify-tag --draft \
+            --title "ChargeGuard $GITHUB_REF_NAME" \
+            --notes-file "docs/release-notes/$GITHUB_REF_NAME.md"

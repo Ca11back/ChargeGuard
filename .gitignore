@@ -1,17 +1,9 @@
-# Local AI/dev workflow state
-.agents/
-.codex/
-.trellis/
-AGENTS.md
-CHARGEGUARD_AGENT_SPEC.md
+# Private project history and local tools
+/.local-history/
+/.agents/
+/.codex/
+/AGENTS.md
+/CHARGEGUARD_AGENT_SPEC.md
 
-# Generated local indexes and build output
-.codegraph/
-target/
-
-# Arch package build output
-packaging/arch/pkg/
-packaging/arch/src/
-packaging/arch/*.pkg.tar*
-packaging/arch/*.tar.gz
-packaging/arch/*.tar.zst
+# GNOME extension bundles
+/dist/
